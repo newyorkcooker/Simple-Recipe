@@ -62,6 +62,11 @@ header {
 }
 
 @media (max-width: 600px) {
+    header {
+        height: 45vh;
+        min-height: 280px;
+    }
+
     .hero-content {
         padding: 0.5rem;
     }
@@ -70,6 +75,14 @@ header {
         white-space: nowrap;
         font-size: 8vw; /* Scale font based on viewport width to fit one line */
         line-height: 1.2;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-content p {
+        font-size: 0.95rem;
+        margin-bottom: 1rem;
+        line-height: 1.4;
+        opacity: 0.9;
     }
 }
 
