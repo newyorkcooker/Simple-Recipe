@@ -282,7 +282,9 @@ footer {
     }
     
     .sidebar {
+        flex: auto; /* Reset flex basis to avoid fixed height in column mode */
         width: 100%;
+        height: auto; /* Ensure height is determined by content */
         position: sticky;
         top: 0;
         z-index: 100;
