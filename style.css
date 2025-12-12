@@ -58,9 +58,13 @@ header {
 }
 
 @media (max-width: 600px) {
+    .hero-content {
+        padding: 0.5rem;
+    }
+
     .hero-content h1 {
-        white-space: normal; /* Allow wrapping on very small screens to prevent overflow */
-        font-size: 2.5rem;
+        white-space: nowrap;
+        font-size: 8vw; /* Scale font based on viewport width to fit one line */
         line-height: 1.2;
     }
 }
