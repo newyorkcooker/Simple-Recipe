@@ -43,16 +43,26 @@ header {
 
 .hero-content {
     padding: 2rem;
-    max-width: 800px;
+    width: 100%;
+    max-width: 1200px;
     animation: fadeIn 1s ease-out;
 }
 
 .hero-content h1 {
-    font-size: 4rem;
+    font-size: clamp(2rem, 5vw, 5rem);
     margin-bottom: 1rem;
     font-weight: 700;
     font-style: italic;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .hero-content h1 {
+        white-space: normal; /* Allow wrapping on very small screens to prevent overflow */
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
 }
 
 .hero-content p {
@@ -274,10 +284,6 @@ footer {
 }
 
 @media (max-width: 600px) {
-    .hero-content h1 {
-        font-size: 2.5rem;
-    }
-    
     .nutrition-grid {
         grid-template-columns: repeat(2, 1fr);
     }
