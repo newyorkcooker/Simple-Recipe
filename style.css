@@ -278,6 +278,7 @@ footer {
 @media (max-width: 850px) {
     .content-wrapper {
         flex-direction: column;
+        gap: 0;
     }
     
     .sidebar {
@@ -286,7 +287,7 @@ footer {
         top: 0;
         z-index: 100;
         background: var(--bg-color); /* Match body bg */
-        margin-bottom: 2rem;
+        margin-bottom: 1rem;
         padding: 10px 0;
         /* Make sidebar horizontal scroll on mobile */
         overflow-x: auto;
