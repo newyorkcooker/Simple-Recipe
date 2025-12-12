@@ -410,6 +410,11 @@ footer {
         flex-direction: row; /* Keep side-by-side layout */
         gap: 1rem; /* Reduce gap slightly for mobile */
     }
+
+    .step-image {
+        height: 200px;
+        object-fit: cover;
+    }
 }
 
 @keyframes fadeIn {
