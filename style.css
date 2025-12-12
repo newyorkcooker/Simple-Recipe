@@ -9,6 +9,10 @@
     --font-body: 'Lora', serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -122,6 +126,7 @@ header {
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
     margin-bottom: 2rem;
+    scroll-margin-top: 80px; /* Offset for sticky header */
 }
 
 h2 {
@@ -338,9 +343,17 @@ footer {
         white-space: nowrap;
     }
     
+    /* Fix hover effect from desktop causing layout shift */
+    .sidebar a:hover {
+        padding-left: 14px;
+        color: var(--text-color);
+        background: #f9f9f9;
+    }
+
     .sidebar a:active {
         background: var(--primary-color);
         color: white;
+        border-color: var(--primary-color);
     }
 }
 
