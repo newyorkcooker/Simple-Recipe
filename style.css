@@ -390,8 +390,8 @@ footer {
     }
     
     .step {
-        flex-direction: column;
-        gap: 0.5rem;
+        flex-direction: row; /* Keep side-by-side layout */
+        gap: 1rem; /* Reduce gap slightly for mobile */
     }
 }
 
